@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Irfan Elahi</title>
+<meta name="claude:search" content="Portfolio website of Irfan Elahi, a full stack Laravel and Vue developer and team lead in Islamabad. Shows his projects, skills, work experience, education and contact details, with a small demo that follows a request from a Vue form through Laravel and back. Opens on an illustrated soft morning over the Margalla Hills that turns to night in dark mode. Built with Bootstrap 5; also a personal site, resume or CV page.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@500&family=Reem+Kufi:wght@500;600&display=swap">
+<style>
+/* Light: navy leads, pale mist supports, steel blue is the accent. Dark: lake teal, apricot, violet */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08222b);--ink:light-dark(#1b2a38,#eaf4f3);--soft:light-dark(#52626f,#a9c3c7);--line:light-dark(#d5dde3,#23454f);--lake:light-dark(#1f3b57,#0b3440);--sun:light-dark(#e8eef2,#143f4c);--accent:light-dark(#2a6190,#cdb0f7);--btn:light-dark(#2a6190,#7d50c4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html{scroll-padding-top:76px}
+*{min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.navbar-brand{font-family:"Reem Kufi",Figtree,sans-serif;font-weight:600;line-height:1.1}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:.5em}
+h3{font-size:24px;margin-bottom:4px}
+h1,h2,h3,.navbar-brand{word-spacing:.12em}
+p{max-width:62ch}
+a{color:var(--accent)}
+.wrap{max-width:1240px;padding-inline:max(20px,4vw);margin-inline:auto}
+.band{padding-block:clamp(56px,7vw,104px)}
+.soft{color:var(--soft)}
+.btn{min-height:46px;padding:10px 22px;border-radius:6px;font-weight:600;display:inline-flex;align-items:center;justify-content:center}
+.btn-main,.btn-main:hover,.btn-main:active{background:var(--btn)!important;color:#fff!important;border-color:var(--btn)!important}
+.btn-main:hover{filter:brightness(1.12)}
+.btn-line,.btn-line:hover,.btn-line:active{border:2px solid currentColor!important;color:inherit!important;background:none!important}
+.btn-line:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--accent)!important;outline-offset:3px;box-shadow:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.navbar{background:var(--bg);border-bottom:1px solid var(--line);padding-block:8px}
+.navbar .wrap{width:100%;display:flex;flex-wrap:wrap;align-items:center}
+.navbar-brand{font-size:24px;color:var(--ink)!important}
+.navbar .nav-link{color:var(--ink);padding:10px 14px;font-weight:500}
+.navbar .nav-link.active,.navbar .nav-link:hover{color:var(--accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.icon{width:44px;height:44px;border:0;background:none;color:var(--ink);display:grid;place-items:center;border-radius:6px}
+.icon svg{width:24px;height:24px}
+</style>
+<nav class="navbar navbar-expand-md sticky-top" id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="navbar-brand me-auto" href="#home">Irfan Elahi</a>
+    <button class="icon order-md-2" id="theme" type="button" aria-label="Switch between day and night"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    <button class="icon d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <div class="collapse navbar-collapse flex-grow-0" id="menu">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:clamp(640px,90svh,820px);background:linear-gradient(light-dark(#f1f5f7,#061a2b),light-dark(#f5e4d2,#1c4a63) 78%)}
+.hero .wrap{position:relative;z-index:2;padding-top:clamp(36px,6vw,76px)}
+.hero h1{font-size:clamp(46px,8vw,92px);line-height:1;margin:0}
+.urdu{font-family:"Noto Nastaliq Urdu",serif;font-size:clamp(30px,4.6vw,56px);line-height:2;color:light-dark(#2a6190,#ffc58f)}
+.hero p{font-size:clamp(18px,2vw,22px);max-width:34ch;line-height:1.45}
+.scene{position:absolute;inset:auto 0 0;width:100%;height:clamp(300px,52%,430px)}
+.stars{fill:light-dark(#fff0,#fff)}
+@media(max-width:600px){.scene{width:calc(100% + 90px);left:-90px;right:auto}.stars{display:none}}
+</style>
+<header class="hero" id="home">
+  <div class="wrap">
+    <div class="d-flex flex-wrap align-items-center column-gap-5">
+      <h1>Irfan Elahi</h1><span class="urdu" lang="ur" dir="rtl">عرفان الٰہی</span>
+    </div>
+    <p class="mt-2 mb-4">Team lead and full stack developer in Islamabad, building web applications with Laravel and Vue.</p>
+    <div class="d-flex flex-wrap gap-3"><a class="btn btn-main" href="#contact">Contact me</a><a class="btn btn-line" href="#experience">See my experience</a></div>
+  </div>
+  <svg class="scene" id="scene" viewBox="0 0 1440 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Margalla Hills and Faisal Mosque in Islamabad, seen across a lake">
+    <defs>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop style="stop-color:light-dark(#b9c9d4,#24566c)"/><stop offset="1" style="stop-color:var(--lake)"/></linearGradient>
+      <clipPath id="near"><path d="M0 268C110 226 210 214 330 238S560 296 690 262s260-36 380-10 230-32 370-20v110H0z"/></clipPath>
+    </defs>
+    <g data-d=".22"><circle cx="575" cy="150" r="98" style="fill:light-dark(#fbeedb,#1f5269)"/><circle cx="575" cy="150" r="62" style="fill:light-dark(#fffaf0,#f3ead2)"/></g>
+    <path data-d=".16" style="fill:light-dark(#c5d3dc,#1a4459)" d="M0 190C90 150 150 96 250 118s130 52 220 34 150-86 250-78 130 60 220 46 160-84 270-62 150 60 230 40v240H0z"/>
+    <path data-d=".1" style="fill:light-dark(#9fb4c2,#143a4b)" d="M0 236c80-24 140-92 240-84s150 78 250 70 160-60 250-54 170 70 270 46 160-74 250-60 120 40 180 30v200H0z"/>
+    <g data-d=".05">
+      <path style="fill:light-dark(#7590a0,#0f3038)" d="M0 268C110 226 210 214 330 238S560 296 690 262s260-36 380-10 230-32 370-20v110H0z"/>
+      <g clip-path="url(#near)"><path style="fill:light-dark(#67828f,#0b272f)" d="M330 238c60 40 90 70 100 110H180c60-30 120-60 150-110zM1210 240c50 34 60 70 70 110H1080c60-30 100-60 130-110z"/></g>
+    </g>
+    <g><!-- mosque -->
+      <g style="fill:light-dark(#ffffff,#d5e2e2)"><path d="M752 318l3-168 5-34 5 34 3 168zM792 318l3-150 4-28 4 28 3 150zM914 318l3-150 4-28 4 28 3 150zM952 318l3-168 5-34 5 34 3 168z"/></g>
+      <g style="fill:light-dark(#c4d0d8,#7f9ea6)"><path d="M760 116l5 34 3 168h-8zM799 140l4 28 3 150h-7zM921 140l4 28 3 150h-7zM960 116l5 34 3 168h-8z"/></g>
+      <path style="fill:light-dark(#ffffff,#e6efee)" d="M860 190L770 318h90z"/>
+      <path style="fill:light-dark(#cbd6dd,#93afb5)" d="M860 190l90 128h-90z"/>
+      <path style="fill:light-dark(#e6ecf0,#c0d1d3)" d="M860 190l-34 128h34z"/>
+      <path style="fill:light-dark(#7f97a6,#ffcf87)" d="M860 252l-24 66h48z"/>
+      <path style="fill:none;stroke:light-dark(#2a6190,#ffc58f);stroke-width:3" d="M860 190v-14m-5-7a6 6 0 1 0 10 0"/>
+      <path style="fill:light-dark(#ffffff,#b4c8cb)" d="M722 314h276v12H722z"/>
+    </g>
+    <g id="trees" style="fill:light-dark(#3d5a6b,#071d24)"></g>
+    <path fill="url(#water)" d="M0 336h1440v94H0z"/>
+    <g style="stroke:light-dark(#ffffff,#8fb9c4);stroke-width:3;stroke-linecap:round;opacity:.65"><path d="M520 350h110M545 364h62M556 378h44M810 352h100M832 368h58M180 362h90M1080 358h120M330 388h70M960 392h90M690 400h60"/></g>
+  </svg>
+</header>
+
+<style>
+.about{background:var(--lake);color:#f1f8f7}
+.about .lead{font-size:clamp(22px,2.7vw,32px);line-height:1.38;max-width:30em;font-weight:400}
+.facts dt{font-weight:400;color:#b9d6da;font-size:16px}
+.facts dd{font-size:20px;font-weight:600;margin-bottom:18px;line-height:1.35}
+</style>
+<section class="about band" id="about"><div class="wrap">
+  <div class="row gy-5 gx-lg-5">
+    <div class="col-lg-8"><h2>About</h2>
+      <p class="lead">I am a computer scientist by training and a full stack developer by profession. I have worked on every stage of the development cycle for dynamic web projects, and today I work mainly with Laravel and Vue.</p>
+    </div>
+    <dl class="facts col-lg-4 mb-0">
+      <dt>Current role</dt><dd>Full stack developer at ScrumAD</dd>
+      <dt>Developing professionally</dt><dd>Since May 2020</dd>
+      <dt>Based in</dt><dd class="mb-0">Islamabad, Pakistan</dd>
+    </dl>
+  </div>
+</div></section>
+
+<style>
+.work{background:light-dark(#f4f6f8,#0b2b35)}
+.shot{display:block;aspect-ratio:16/10;border-radius:8px;overflow:hidden;margin-bottom:18px;background:light-dark(#1f3b57,#0f4c5c);border:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot.name{display:grid;place-items:center;text-align:center;padding:20px;color:light-dark(#f2dfc6,#ffd3a1);font:600 clamp(28px,3.2vw,38px)/1.1 "Reem Kufi",Figtree,sans-serif;word-spacing:.12em;text-decoration:none}
+.proj{display:flex;flex-direction:column;height:100%}
+.proj p{margin-bottom:14px}
+.proj>a:last-child{margin-top:auto;font-weight:600;padding-block:8px;align-self:flex-start;text-underline-offset:4px}
+</style>
+<section class="work band" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="row g-4 g-lg-5">
+    <div class="col-md-6 col-lg-4"><article class="proj">
+      <!-- To use a screenshot: save it as img/salesgod-crm.jpg and copy the image link from the next project -->
+      <a class="shot name" href="https://salesgodcrm.net/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">SalesGod CRM</a>
+      <h3>SalesGod CRM</h3><p>A customer relationship management (CRM) web application.</p>
+      <a href="https://salesgodcrm.net/" target="_blank" rel="noopener">Visit SalesGod CRM</a></article></div>
+    <div class="col-md-6 col-lg-4"><article class="proj">
+      <a class="shot" href="https://scrumad.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/scrumad.jpg" width="1120" height="700" alt=""></a>
+      <h3>ScrumAD</h3><p>Company website for an Islamabad software house, with its services, projects, careers and quote requests.</p>
+      <a href="https://scrumad.com/" target="_blank" rel="noopener">Visit ScrumAD</a></article></div>
+    <div class="col-md-6 col-lg-4"><article class="proj">
+      <a class="shot" href="https://wycombetrade.co.uk/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/wycombe-traders.jpg" width="1120" height="700" alt=""></a>
+      <h3>Wycombe Traders</h3><p>Product catalogue for a UK supplier of aircraft parts, tools and maintenance, organised by category with prices.</p>
+      <a href="https://wycombetrade.co.uk/" target="_blank" rel="noopener">Visit Wycombe Traders</a></article></div>
+  </div>
+</div></section>
+
+<style>
+.skill{border-top:2px solid var(--ink);padding-top:16px}
+.skill p{margin:0}
+.demo{background:var(--sun);border-radius:10px;padding:clamp(20px,3.4vw,44px);margin-top:clamp(48px,6vw,80px)}
+.demo .note{font-size:15px}
+.demo .form-control{min-height:46px;font-size:16px;background:var(--bg);color:var(--ink);border:1px solid var(--soft)}
+#list{list-style:none;padding:0;margin:18px 0 0}
+#list li{padding:9px 0;border-top:1px solid light-dark(#c3d0da,#2f6070);overflow-wrap:anywhere}
+@media(max-width:480px){.steps .nav-link{font-size:14px;letter-spacing:-.01em}}
+#msg{min-height:26px;margin:8px 0 0;font-weight:500;color:light-dark(#1f4a70,#dcc6fb)}
+#msg.ok{color:inherit}
+.steps{gap:0;border:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps .nav-link{width:100%;min-height:52px;border-radius:0;padding:8px 4px;font-size:15px;font-weight:600;color:var(--ink);background:none;border:0;border-bottom:4px solid light-dark(#c3d0da,#2f6070)}
+.steps .nav-link.active{background:none;color:var(--ink);border-bottom-color:var(--accent)}
+.demo pre{background:light-dark(#1b2a38,#05171d);color:#e4f1f0;border-radius:0 0 8px 8px;padding:20px;margin:0;font-size:14px;line-height:1.65;min-height:290px;overflow-x:auto}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="row g-4 g-lg-5">
+    <div class="col-md-4"><div class="skill h-100"><h3>Back end</h3><p>Laravel, CodeIgniter and PHP</p></div></div>
+    <div class="col-md-4"><div class="skill h-100"><h3>Front end</h3><p>Vue and Bootstrap</p></div></div>
+    <div class="col-md-4"><div class="skill h-100"><h3>Leadership</h3><p>Team lead with experience across the whole development cycle</p></div></div>
+  </div>
+
+  <div class="demo"><div class="row g-4 g-lg-5">
+    <div class="col-lg-5">
+      <h3 class="mb-2">Follow a request through the stack</h3>
+      <p>Save a task and watch it pass from the Vue form to Laravel and back. Leave it blank to see validation.</p>
+      <form id="form" novalidate>
+        <label class="form-label fw-semibold" for="task">Task</label>
+        <div class="d-flex gap-2"><input class="form-control" id="task" maxlength="60" autocomplete="off" value="Review the pull request"><button class="btn btn-main flex-shrink-0" id="save">Save task</button></div>
+        <p id="msg" role="status"></p>
+      </form>
+      <ul id="list"><li>Plan the sprint</li></ul>
+      <p class="note mb-0 mt-3">A simulation with sample code. Nothing leaves your browser.</p>
+    </div>
+    <div class="col-lg-7">
+      <div class="nav steps" role="tablist" aria-label="Layers of the request">
+        <button class="nav-link active" id="t0" data-bs-toggle="tab" data-bs-target="#p0" type="button" role="tab" aria-controls="p0" aria-selected="true">Vue form</button>
+        <button class="nav-link" id="t1" data-bs-toggle="tab" data-bs-target="#p1" type="button" role="tab" aria-controls="p1" aria-selected="false">Route</button>
+        <button class="nav-link" id="t2" data-bs-toggle="tab" data-bs-target="#p2" type="button" role="tab" aria-controls="p2" aria-selected="false">Controller</button>
+        <button class="nav-link" id="t3" data-bs-toggle="tab" data-bs-target="#p3" type="button" role="tab" aria-controls="p3" aria-selected="false">Response</button>
+      </div>
+      <div class="tab-content">
+<div class="tab-pane active" id="p0" role="tabpanel" aria-labelledby="t0" tabindex="0"><pre><code>&lt;script setup&gt;
+import { ref } from 'vue'
+import axios from 'axios'
+
+const title = ref('')
+const tasks = ref([])
+
+async function save() {
+  const { data } = await axios.post(
+    '/api/tasks', { title: title.value }
+  )
+  tasks.value.unshift(data)
+}
+&lt;/script&gt;</code></pre></div>
+<div class="tab-pane" id="p1" role="tabpanel" aria-labelledby="t1" tabindex="0"><pre><code>// routes/api.php
+
+use App\Http\Controllers\TaskController;
+use Illuminate\Support\Facades\Route;
+
+Route::post(
+    '/tasks',
+    [TaskController::class, 'store']
+);</code></pre></div>
+<div class="tab-pane" id="p2" role="tabpanel" aria-labelledby="t2" tabindex="0"><pre><code>// TaskController.php
+
+public function store(Request $request)
+{
+    $data = $request-&gt;validate([
+        'title' =&gt; 'required|max:60',
+    ]);
+
+    $task = Task::create($data);
+
+    return response()-&gt;json($task, 201);
+}</code></pre></div>
+<div class="tab-pane" id="p3" role="tabpanel" aria-labelledby="t3" tabindex="0"><pre><code id="res">HTTP/1.1 201 Created
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "Plan the sprint"
+}</code></pre></div>
+      </div>
+    </div>
+  </div></div>
+</div></section>
+
+<style>
+.exp{background:light-dark(#f4f6f8,#0b2b35)}
+.line{list-style:none;margin:0;padding:0}
+.line li{position:relative;padding:0 0 40px 40px}
+.line li:last-child{padding-bottom:0}
+.line li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;border:4px solid var(--lake);border-color:light-dark(#1f3b57,#7fb4bf);background:light-dark(#f4f6f8,#0b2b35);z-index:1}
+.line li::after{content:"";position:absolute;left:8px;top:22px;bottom:-6px;width:2px;background:light-dark(#1f3b57,#7fb4bf)}
+.line li:last-child::after{display:none}
+.line li.now::before{background:var(--accent);border-color:var(--accent)}
+.line .now h3{font-size:clamp(28px,3.4vw,38px)}
+.line p{margin:0}
+.side{border-top:2px solid var(--ink);padding-top:16px}
+.side+.side{margin-top:36px}
+.lang{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid var(--line)}
+</style>
+<section class="exp band" id="experience"><div class="wrap">
+  <div class="row gy-5 gx-lg-5">
+    <div class="col-lg-7"><h2>Experience</h2>
+      <ol class="line">
+        <li class="now"><h3>ScrumAD</h3><p class="fw-semibold">Full stack developer</p><p class="soft">November 2023 to present, Islamabad</p></li>
+        <li><h3>Cplus Soft</h3><p class="fw-semibold">Web developer</p><p class="soft">April 2021 to June 2023, Islamabad</p></li>
+        <li><h3>Viral Webbs</h3><p class="fw-semibold">Web developer</p><p class="soft">October 2020 to March 2021, Pakistan</p></li>
+        <li><h3>ZAMH Technologies</h3><p class="fw-semibold">Web developer</p><p class="soft">May 2020 to October 2020, Islamabad</p></li>
+      </ol>
+    </div>
+    <div class="col-lg-5">
+      <div class="side"><h3>Education</h3><p class="fw-semibold mb-0">Bachelor's degree in Computer Science</p><p class="mb-0">National University of Computer and Emerging Sciences</p><p class="soft mb-0">2013 to 2017</p></div>
+      <div class="side"><h3>Award</h3><p class="mb-0">Prime Minister's National ICT Study Scholarship</p></div>
+      <div class="side"><h3 class="mb-2">Languages</h3>
+        <div class="lang"><span class="fw-semibold">Urdu</span><span class="soft">Native or bilingual</span></div>
+        <div class="lang"><span class="fw-semibold">Saraiki</span><span class="soft">Native or bilingual</span></div>
+        <div class="lang"><span class="fw-semibold">English</span><span class="soft">Professional working</span></div>
+        <div class="lang"><span class="fw-semibold">Punjabi</span><span class="soft">Limited working</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--lake);color:#f1f8f7}
+.contact .btn-main,.contact .btn-main:hover,.contact .btn-main:active{background:light-dark(#f2dfc6,#ffd3a1)!important;border-color:light-dark(#f2dfc6,#ffd3a1)!important;color:#0c2a33!important}
+.mail{font:600 clamp(22px,4.6vw,52px)/1.2 "Reem Kufi",Figtree,sans-serif;color:light-dark(#f2dfc6,#ffd3a1);text-underline-offset:.16em;text-decoration-thickness:2px;overflow-wrap:anywhere}
+.mail:hover{color:#fff}
+.contact :focus-visible{outline-color:light-dark(#f2dfc6,#ffd3a1)!important}
+footer{border-top:1px solid #3d7482;margin-top:clamp(48px,6vw,80px);padding-top:22px;color:#c5dde0;font-size:15px}
+footer a,footer a:hover{color:inherit}
+</style>
+<section class="contact band pb-4" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Have a web project or a role to discuss? Send me an email.</p>
+  <p class="my-4 mw-100"><a class="mail" href="mailto:irfan.elahi187@gmail.com">irfan.elahi187@gmail.com</a></p>
+  <div class="d-flex flex-wrap gap-3"><button class="btn btn-main" id="copy" type="button">Copy email address</button><a class="btn btn-line" href="https://www.linkedin.com/in/irfan-elahi-9b3291b6/" target="_blank" rel="noopener">View LinkedIn profile</a></div>
+  <footer class="d-flex flex-wrap justify-content-between gap-2"><span>Irfan Elahi, Islamabad</span><a href="#home">Back to top</a></footer>
+</div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), root=document.documentElement;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calm) root.style.scrollBehavior='smooth';
+
+// Day and night: one attribute drives Bootstrap and the illustration
+const osDark=matchMedia('(prefers-color-scheme:dark)');
+const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':osDark.matches;
+const sync=()=>root.setAttribute('data-bs-theme',isDark()?'dark':'light');
+try{const t=localStorage.getItem('theme');if(t&&!root.dataset.theme)root.dataset.theme=t}catch(e){}
+sync();osDark.addEventListener('change',sync);
+const themeWatch=new MutationObserver(sync);themeWatch.observe(root,{attributes:true,attributeFilter:['data-theme']});
+$('theme').onclick=()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}};
+
+// Trees along the shore, and stars that show at night
+const NS='http://www.w3.org/2000/svg';
+let trees='';
+for(let i=0;i<64;i++){const x=i*23.2+(i*37%13),r=9+(i*53%11);if(x>735&&x<985)continue;
+  trees+=i%4?`<ellipse cx="${x}" cy="${332-r}" rx="${r*1.25}" ry="${r}"/>`:`<path d="M${x-7} 338L${x} ${290-r}l7 ${48+r}z"/>`}
+$('trees').innerHTML=trees+'<path d="M0 326h1440v12H0z"/>';
+const sky=document.createElementNS(NS,'svg');
+sky.setAttribute('aria-hidden','true');sky.setAttribute('class','stars');
+sky.style.cssText='position:absolute;inset:0;width:100%;height:60%';
+sky.innerHTML=Array.from({length:70},(_,i)=>`<circle cx="${46+(i*33.4)%54}%" cy="${(i*37.3)%100}%" r="${.7+i%3*.45}" opacity="${.35+i%4*.18}"/>`).join('');
+$('home').prepend(sky);
+
+// Hills drift at different speeds on scroll
+if(!calm){const layers=[...document.querySelectorAll('#scene [data-d]')];let busy=false;
+  addEventListener('scroll',()=>{if(busy||scrollY>900)return;busy=true;requestAnimationFrame(()=>{layers.forEach(l=>l.setAttribute('transform',`translate(0 ${scrollY*l.dataset.d})`));busy=false})},{passive:true})}
+
+// Menu closes after a choice, and the current section is marked
+const menu=$('menu');
+menu.addEventListener('click',e=>{if(e.target.closest('a')&&menu.classList.contains('show'))bootstrap.Collapse.getOrCreateInstance(menu).hide()});
+new bootstrap.ScrollSpy(document.body,{target:'#nav',rootMargin:'-30% 0px -60%'});
+
+// Request demo
+const wait=ms=>new Promise(r=>setTimeout(r,ms)), show=i=>bootstrap.Tab.getOrCreateInstance($('t'+i)).show();
+let id=1;
+$('form').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const title=$('task').value.trim(), msg=$('msg'), btn=$('save');
+  if(btn.disabled)return;
+  btn.disabled=true;msg.className='ok';
+  const say=['Vue sends the request','Laravel matches the route','The controller validates the task'];
+  for(let i=0;i<3;i++){show(i);msg.textContent=say[i];await wait(calm?500:1000)}
+  const ok=!!title, body=ok?{id:++id,title}:{message:'The title field is required.',errors:{title:['The title field is required.']}};
+  $('res').textContent=`HTTP/1.1 ${ok?'201 Created':'422 Unprocessable Content'}\nContent-Type: application/json\n\n${JSON.stringify(body,null,2)}`;
+  show(3);
+  if(ok){const li=document.createElement('li');li.textContent=title;$('list').prepend(li);while($('list').children.length>4)$('list').lastChild.remove();$('task').value='';msg.textContent='Task saved'}
+  else{msg.className='';msg.textContent='Enter a task title, then save again.';$('task').focus()}
+  btn.disabled=false;
+});
+
+// Copy email
+$('copy').onclick=async()=>{const b=$('copy');
+  try{await navigator.clipboard.writeText('irfan.elahi187@gmail.com');b.textContent='Email address copied'}catch(e){b.textContent='Select the address above to copy it'}
+  setTimeout(()=>b.textContent='Copy email address',2500)};
+}
+</script>
+<script type="module">const h=self.claude?.hot,e=document.getElementById('task');e.addEventListener('input',()=>h?.snapshot(()=>({task:e.value})));h?.ready(d=>{if(typeof d?.task==='string')e.value=d.task})</script>
+</body>
+</html>
