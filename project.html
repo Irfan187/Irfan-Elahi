@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Project | Irfan Elahi</title>
+    <meta name="description" content="Project details, features and screenshots from the portfolio of Irfan Elahi.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects by Irfan Elahi">
+    <meta property="og:description" content="Project details, features and screenshots.">
+    <link rel="icon"
+          href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiByb2xlPSJpbWciPjx0aXRsZT7YuTwvdGl0bGU+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMDIuNCIgZmlsbD0iIzE4MTgxQiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyNC41NCAyOTEuMjUpIHNjYWxlKDAuNjM4MTUpIj48cGF0aCBmaWxsPSIjRkFGQUZBIiBkPSJNMTQyIDIwMFE5OSAxODYgNjYgMTUwUTM0IDExNCAzNCA1OVEzNCAyMiA0NCAtNFE1NCAtMzEgNzAgLTUzUTQwIC04MSAzMCAtMTE2UTE5IC0xNTEgMjYgLTE4N1EzMiAtMjIzIDUyIC0yNTNRNzMgLTI4MyAxMDUgLTMwMlExMzcgLTMyMCAxNzggLTMyMFEyMTIgLTMyMCAyMzYgLTMwNFEyNjEgLTI4NyAyNzYgLTI2NFEyOTAgLTI0MiAyOTIgLTIyNFEyNjcgLTI0MyAyNDQgLTI1MFEyMjEgLTI1OCAyMDIgLTI1NFExODUgLTI1MiAxNzIgLTIzNlExNTggLTIyMSAxNTggLTIwNFExNTggLTE4NyAxNjkgLTE3MlExODAgLTE1OCAyMDIgLTE0OVEyMjMgLTE0MCAyNTYgLTE0MEgzNTlMMjk5IDBIMjM2UTIyNCAwIDIwNyA4UTE5MCAxNSAxNzggMzBRMTY1IDQ2IDE2NSA3MlExNjUgMTA0IDE4MiAxMjRRMTk5IDE0MyAyMjYgMTUyUTI1MiAxNjAgMjgyIDE2MVEzMTMgMTYyIDM0MiAxNThRMzcwIDE1NCAzODkgMTQ3UTM3MiAxNjggMzQyIDE4MlEzMTIgMTk2IDI3NiAyMDNRMjQxIDIxMCAyMDYgMjEwUTE3MSAyMDkgMTQyIDIwMFoiLz48L2c+PC9zdmc+"
+          type="image/svg+xml">
+    <script>try {
+        const r = document.documentElement, t = localStorage.getItem('theme');
+        if (t && !r.dataset.theme) r.dataset.theme = t;
+        r.setAttribute('data-bs-theme', r.dataset.theme === 'light' ? 'light' : 'dark')
+    } catch (e) {
+    }</script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@500&family=Space+Grotesk:wght@600;700&display=swap">
+    <style>
+        /* Dark is the default theme; data-theme="light" switches to day */
+        :root {
+            color-scheme: dark;
+            --bg: #18181B;
+            --surface: #27272A;
+            --heading: #FAFAFA;
+            --body: #A1A1AA;
+            --border: #3F3F46;
+            --primary: #FF6B5E;
+            --primary-hover: #FF8A80;
+            --on-primary: #18181B;
+            --secondary: #67E8F9;
+            --hill1: #2B2B30;
+            --hill2: #232327;
+            --hill3: #1D1D21;
+            --tree: #131316;
+            --stone: #E4E4E7;
+            --stone2: #A1A1AA;
+            --stone3: #C6C6CC;
+            --glass: #52525B;
+            --water: #1F1F23;
+            --ripple: #71717A;
+            --sans: Inter, system-ui, sans-serif;
+            --display: "Space Grotesk", Inter, sans-serif;
+            --mono: "JetBrains Mono", ui-monospace, monospace
+        }
+
+        :root[data-theme=light] {
+            color-scheme: light;
+            --bg: #FFFFFF;
+            --surface: #F4F4F5;
+            --heading: #18181B;
+            --body: #52525B;
+            --border: #E4E4E7;
+            --primary: #C8321F;
+            --primary-hover: #A32617;
+            --on-primary: #FFFFFF;
+            --secondary: #0E7490;
+            --hill1: #EDEDF0;
+            --hill2: #DEDEE2;
+            --hill3: #C9C9CF;
+            --tree: #8E8E97;
+            --stone: #FFFFFF;
+            --stone2: #B4B4BC;
+            --stone3: #E4E4E7;
+            --glass: #71717A;
+            --water: #EDEDF0;
+            --ripple: #A1A1AA
+        }
+
+        html {
+            scroll-padding-top: 72px;
+            scroll-behavior: auto !important
+        }
+
+        * {
+            min-width: 0
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--body);
+            font: 400 1.0625rem/1.65 var(--sans);
+            overflow-x: clip
+        }
+
+        h1, h2, h3 {
+            font-family: var(--display);
+            font-weight: 700;
+            letter-spacing: -.02em;
+            line-height: 1.15;
+            color: var(--heading);
+            margin: 0
+        }
+
+        h2 {
+            font-size: clamp(1.75rem, 3vw, 2.25rem);
+            margin-bottom: 40px
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            font-weight: 600
+        }
+
+        p {
+            max-width: 65ch;
+            margin: 0
+        }
+
+        a {
+            color: var(--primary);
+            text-underline-offset: 4px;
+            transition: color .16s
+        }
+
+        a:hover {
+            color: var(--primary-hover)
+        }
+
+        strong {
+            color: var(--heading);
+            font-weight: 600
+        }
+
+        .wrap {
+            width: 100%;
+            max-width: 1168px;
+            margin-inline: auto;
+            padding-inline: 24px
+        }
+
+        .sec {
+            padding-block: 104px;
+            border-top: 1px solid var(--border)
+        }
+
+        .btn {
+            --bs-btn-font-weight: 600;
+            min-height: 48px;
+            padding: 10px 22px;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: background-color .16s, border-color .16s, color .16s
+        }
+
+        .btn-fill, .btn-fill:hover, .btn-fill:active, .btn-fill:disabled {
+            background: var(--primary) !important;
+            border: 1px solid var(--primary) !important;
+            color: var(--on-primary) !important
+        }
+
+        .btn-fill:hover {
+            background: var(--primary-hover) !important;
+            border-color: var(--primary-hover) !important
+        }
+
+        .btn-out, .btn-out:hover, .btn-out:active {
+            background: none !important;
+            border: 1px solid var(--body) !important;
+            color: var(--heading) !important
+        }
+
+        .btn-out:hover {
+            border-color: var(--heading) !important;
+            background: var(--surface) !important
+        }
+
+        .tags {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0;
+            padding: 0
+        }
+
+        .tags li {
+            font: 500 .8125rem/1.5 var(--mono);
+            color: var(--secondary);
+            border: 1px solid var(--secondary);
+            border-radius: 6px;
+            padding: 3px 10px
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--heading) !important;
+            outline-offset: 3px;
+            box-shadow: none !important
+        }
+
+        .skip {
+            position: absolute;
+            left: 16px;
+            top: -80px;
+            z-index: 2000;
+            background: var(--heading);
+            color: var(--bg);
+            padding: 12px 16px;
+            border-radius: 8px
+        }
+
+        .skip:focus {
+            top: 12px;
+            color: var(--bg)
+        }
+
+        @media (max-width: 767px) {
+            .sec {
+                padding-block: 64px
+            }
+
+            h2 {
+                margin-bottom: 32px
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important
+            }
+        }
+    </style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+    .navbar {
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        padding-block: 8px
+    }
+
+    .navbar .wrap {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center
+    }
+
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font: 700 1.125rem/1 var(--display);
+        letter-spacing: -.02em;
+        color: var(--heading);
+        text-decoration: none;
+        min-height: 44px
+    }
+
+    .brand:hover {
+        color: var(--heading)
+    }
+
+    .brand svg {
+        width: 36px;
+        height: 36px;
+        flex: none
+    }
+
+    .navbar .nav-link {
+        color: var(--body);
+        font-weight: 500;
+        font-size: 1rem;
+        padding: 10px 14px;
+        transition: color .16s
+    }
+
+    .navbar .nav-link:hover {
+        color: var(--heading)
+    }
+
+    .navbar .nav-link.active {
+        color: var(--primary);
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 8px
+    }
+
+    .icon {
+        width: 44px;
+        height: 44px;
+        border: 0;
+        background: none;
+        color: var(--heading);
+        display: grid;
+        place-items: center;
+        border-radius: 8px;
+        transition: background-color .16s
+    }
+
+    .icon:hover {
+        background: var(--surface)
+    }
+
+    .icon svg {
+        width: 22px;
+        height: 22px
+    }
+
+    .collapsing {
+        transition: none !important
+    }
+</style>
+<nav class="navbar navbar-expand-md sticky-top" id="nav" aria-label="Main">
+    <div class="wrap">
+        <a class="brand me-auto" href="index.html#home">
+            <svg viewBox="0 0 512 512" aria-hidden="true">
+                <rect width="512" height="512" rx="100" fill="var(--heading)"/>
+                <g transform="translate(124.54 291.25) scale(.63815)">
+                    <path fill="var(--bg)"
+                          d="M142 200Q99 186 66 150Q34 114 34 59Q34 22 44 -4Q54 -31 70 -53Q40 -81 30 -116Q19 -151 26 -187Q32 -223 52 -253Q73 -283 105 -302Q137 -320 178 -320Q212 -320 236 -304Q261 -287 276 -264Q290 -242 292 -224Q267 -243 244 -250Q221 -258 202 -254Q185 -252 172 -236Q158 -221 158 -204Q158 -187 169 -172Q180 -158 202 -149Q223 -140 256 -140H359L299 0H236Q224 0 207 8Q190 15 178 30Q165 46 165 72Q165 104 182 124Q199 143 226 152Q252 160 282 161Q313 162 342 158Q370 154 389 147Q372 168 342 182Q312 196 276 203Q241 210 206 210Q171 209 142 200Z"/>
+                </g>
+            </svg>
+            Irfan Elahi</a>
+        <button class="icon order-md-2" id="theme" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>
+            </svg>
+        </button>
+        <button class="icon d-md-none" id="burger" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Menu">
+            <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+        </button>
+        <div class="collapse navbar-collapse flex-grow-0" id="menu">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link active" href="index.html#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#experience">Experience</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<style>
+    .back {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        margin-bottom: 16px;
+        font-weight: 600
+    }
+
+    .top {
+        padding-block: 40px 80px
+    }
+
+    .top h1 {
+        font-size: clamp(2.25rem, 5vw, 3.75rem);
+        padding-bottom: 32px;
+        border-bottom: 1px solid var(--border)
+    }
+
+    .facts {
+        display: grid;
+        grid-template-columns:repeat(3, minmax(0, 1fr));
+        gap: 16px 32px;
+        margin: 32px 0 24px
+    }
+
+    .facts dt {
+        font-weight: 400;
+        font-size: .9375rem
+    }
+
+    .facts dd {
+        margin: 0;
+        color: var(--heading);
+        font-weight: 600
+    }
+
+    .live {
+        font-weight: 600
+    }
+
+    /* Screenshots open larger when clicked */
+    .zoom {
+        display: block;
+        width: 100%;
+        padding: 0;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        overflow: hidden;
+        background: var(--surface);
+        cursor: zoom-in;
+        transition: border-color .18s
+    }
+
+    .zoom:hover {
+        border-color: var(--primary)
+    }
+
+    .zoom img {
+        display: block;
+        width: 100%;
+        height: auto
+    }
+
+    .cover {
+        margin: 40px 0;
+        border-radius: 16px
+    }
+
+    .lead {
+        font-size: 1.1875rem;
+        max-width: 70ch
+    }
+
+    .feats {
+        background: var(--surface)
+    }
+
+    .feats h2, .gal h2 {
+        text-align: center
+    }
+
+    .feats ol {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 72px
+    }
+
+    .feats li {
+        display: grid;
+        grid-template-columns:minmax(0, 5fr) minmax(0, 7fr);
+        gap: 56px;
+        align-items: center
+    }
+
+    .feats li:nth-child(even) {
+        grid-template-columns:minmax(0, 7fr) minmax(0, 5fr)
+    }
+
+    .feats li:nth-child(even) .zoom {
+        order: -1
+    }
+
+    .feat {
+        display: grid;
+        grid-template-columns:48px minmax(0, 1fr);
+        gap: 12px 24px
+    }
+
+    .num {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        background: var(--primary);
+        color: var(--on-primary);
+        font: 700 1.25rem/1 var(--display)
+    }
+
+    .feat h3 {
+        align-self: center;
+        font-size: 1.5rem
+    }
+
+    .feat p {
+        border-left: 1px solid var(--body);
+        grid-column: 1/-1;
+        margin-left: 24px;
+        padding-left: 47px
+    }
+
+    .shots {
+        display: grid;
+        grid-template-columns:repeat(3, minmax(0, 1fr));
+        gap: 16px
+    }
+
+    .shots img {
+        aspect-ratio: 16/10;
+        object-fit: cover;
+        object-position: left top
+    }
+
+    .sum h2 {
+        margin-bottom: 24px
+    }
+
+    .more {
+        display: grid;
+        grid-template-columns:repeat(2, minmax(0, 1fr));
+        gap: 24px
+    }
+
+    .more a {
+        display: block;
+        color: var(--body);
+        text-decoration: none;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        overflow: hidden;
+        transition: border-color .18s
+    }
+
+    .more a:hover {
+        border-color: var(--primary)
+    }
+
+    .more img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        object-position: left top;
+        border-bottom: 1px solid var(--border)
+    }
+
+    .more div {
+        padding: 24px
+    }
+
+    .more h3 {
+        margin-bottom: 8px
+    }
+
+    #box {
+        width: min(1440px, 100vw - 32px);
+        max-width: none;
+        max-height: none;
+        padding: 0;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        background: var(--bg);
+        color: var(--body);
+        overflow: hidden
+    }
+
+    #box::backdrop {
+        background: rgb(0 0 0/.8)
+    }
+
+    #box img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: calc(100dvh - 104px);
+        object-fit: contain
+    }
+
+    .bar {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        padding: 8px 8px 8px 20px;
+        border-top: 1px solid var(--border)
+    }
+
+    .bar p {
+        flex: 1;
+        max-width: none;
+        font-size: .9375rem;
+        line-height: 1.4
+    }
+
+    @media (max-width: 899px) {
+        .feats li, .feats li:nth-child(even) {
+            grid-template-columns:minmax(0, 1fr);
+            gap: 24px
+        }
+
+        .feats li:nth-child(even) .zoom {
+            order: 0
+        }
+    }
+
+    @media (max-width: 639px) {
+        .top {
+            padding-block: 24px 56px
+        }
+
+        .facts, .shots, .more {
+            grid-template-columns:minmax(0, 1fr)
+        }
+
+        .cover {
+            margin-block: 32px;
+            border-radius: 10px
+        }
+
+        .feat {
+            column-gap: 16px
+        }
+
+        .feat p {
+            border-left: 0;
+            margin-left: 0;
+            padding-left: 0
+        }
+    }
+</style>
+<main id="main">
+    <noscript>
+        <div class="wrap top"><p>This page needs JavaScript. <a href="index.html#projects">Back to projects</a></p></div>
+    </noscript>
+</main>
+
+<dialog id="box" aria-label="Screenshot">
+    <img id="big" alt="">
+    <div class="bar">
+        <p id="cap" aria-live="polite"></p>
+        <button class="icon" id="prev" type="button" aria-label="Previous screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                 stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <button class="icon" id="next" type="button" aria-label="Next screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                 stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+        <button class="icon" id="close" type="button" aria-label="Close screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                 aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+    </div>
+</dialog>
+
+<style>footer {
+    border-top: 1px solid var(--border);
+    padding-block: 24px;
+    font-size: .9375rem
+}</style>
+<footer>
+    <div class="wrap d-flex flex-wrap justify-content-between gap-2"><span>Irfan Elahi, Islamabad</span><a href="#top">Back
+        to top</a></div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="projects.js"></script>
+<script>
+    {
+        const $ = i => document.getElementById(i), root = document.documentElement;
+
+// Day and night: shares the choice made on the home page
+        const isDark = () => root.dataset.theme !== 'light';
+        const sync = () => {
+            root.setAttribute('data-bs-theme', isDark() ? 'dark' : 'light');
+            $('theme').setAttribute('aria-label', isDark() ? 'Switch to day theme' : 'Switch to night theme')
+        };
+        sync();
+        $('theme').onclick = () => {
+            root.dataset.theme = isDark() ? 'light' : 'dark';
+            sync();
+            try {
+                localStorage.setItem('theme', root.dataset.theme)
+            } catch (e) {
+            }
+        };
+
+// Fill the page from projects.js
+        const key = new URLSearchParams(location.search).get('p'),
+            p = Object.hasOwn(PROJECTS, key) ? PROJECTS[key] : null;
+        const img = (s, lazy = true) => {
+            const [w, h] = s.size || [1440, 900];
+            return `<img src="img/projects/${s.src}.webp" width="${w}" height="${h}" alt="${s.alt}"${lazy ? ' loading="lazy"' : ''} decoding="async">`
+        };
+        const zoom = (s, cls = '', lazy = true) => `<button class="zoom ${cls}" type="button">${img(s, lazy)}</button>`;
+        const more = Object.entries(PROJECTS).filter(([k]) => k !== key).map(([k, o]) =>
+            `<a href="project.html?p=${k}">${img({...o.cover, alt: ''})}<div><h3>${o.title}</h3><p>${o.short}</p></div></a>`).join('');
+        const others = `<section class="sec" aria-labelledby="h-more"><div class="wrap">
+            <h2 id="h-more">${p ? 'More projects' : 'Projects'}</h2><div class="more">${more}</div></div></section>`;
+
+        if (p) {
+            document.title = `${p.title} | Irfan Elahi`;
+            document.querySelector('meta[name=description]').content = p.intro;
+            $('main').innerHTML = `
+            <article>
+                <div class="wrap top">
+                    <a class="back" href="index.html#projects">Back to projects</a>
+                    <h1>${p.title}</h1>
+                    <dl class="facts">${p.facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+                    <a class="live" href="${p.url}" target="_blank" rel="noopener">${new URL(p.url).hostname}</a>
+                    ${zoom(p.cover, 'cover', false)}
+                    <p class="lead">${p.intro}</p>
+                </div>
+                <section class="sec feats" aria-labelledby="h-feat"><div class="wrap">
+                    <h2 id="h-feat">Features</h2>
+                    <ol>${p.features.map((f, i) => `<li>
+                        <div class="feat"><span class="num" aria-hidden="true">${i + 1}</span><h3>${f.title}</h3><p>${f.text}</p></div>
+                        ${zoom(f)}</li>`).join('')}</ol>
+                </div></section>
+                <section class="sec gal" aria-labelledby="h-gal"><div class="wrap">
+                    <h2 id="h-gal">Gallery</h2>
+                    <div class="shots">${p.gallery.map(s => zoom(s)).join('')}</div>
+                </div></section>
+                <section class="sec sum" aria-labelledby="h-sum"><div class="wrap">
+                    <h2 id="h-sum">Project summary</h2>
+                    <p class="lead">${p.summary}</p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a class="btn btn-fill" href="${p.url}" target="_blank" rel="noopener">Visit site</a>
+                        <a class="btn btn-out" href="index.html#contact">Contact me</a></div>
+                </div></section>
+            </article>${others}`;
+        } else {
+            $('main').innerHTML = `<div class="wrap top"><h1>Project not found</h1>
+                <p class="lead mt-4">Choose one of the projects below.</p></div>${others}`;
+        }
+
+// Larger view: each screenshot once, in page order
+        const seen = new Set(), pics = [...document.querySelectorAll('.zoom img')].filter(i => !seen.has(i.src) && seen.add(i.src));
+        let at = 0;
+        const view = i => {
+            at = (i + pics.length) % pics.length;
+            $('big').src = pics[at].src;
+            $('big').alt = $('cap').textContent = pics[at].alt
+        };
+        document.querySelectorAll('.zoom').forEach(b => b.onclick = () => {
+            view(pics.findIndex(i => i.src === b.firstElementChild.src));
+            $('box').showModal()
+        });
+        $('prev').onclick = () => view(at - 1);
+        $('next').onclick = () => view(at + 1);
+        $('close').onclick = () => $('box').close();
+        $('box').onclick = e => {
+            if (e.target === $('box')) $('box').close()
+        };
+        $('box').onkeydown = e => {
+            if (e.key === 'ArrowLeft') view(at - 1);
+            if (e.key === 'ArrowRight') view(at + 1)
+        };
+    }
+</script>
+</body>
+</html>
