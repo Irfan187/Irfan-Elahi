@@ -314,7 +314,7 @@
 </style>
 <nav class="navbar navbar-expand-md sticky-top" id="nav" aria-label="Main">
     <div class="wrap">
-        <a class="brand me-auto" href="index.html#home">
+        <a class="brand me-auto" id="brand" href="./">
             <svg viewBox="0 0 512 512" aria-hidden="true">
                 <rect width="512" height="512" rx="100" fill="var(--heading)"/>
                 <g transform="translate(124.54 291.25) scale(.63815)">
@@ -667,6 +667,9 @@
             } catch (e) {
             }
         };
+
+// Opened straight from disk, "./" would list the folder instead of the home page
+        if (location.protocol === 'file:') $('brand').href = 'index.html';
 
 // Fill the page from projects.js
         const key = new URLSearchParams(location.search).get('p'),

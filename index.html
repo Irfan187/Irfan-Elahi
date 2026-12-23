@@ -315,7 +315,7 @@
 </style>
 <nav class="navbar navbar-expand-md sticky-top" id="nav" aria-label="Main">
     <div class="wrap">
-        <a class="brand me-auto" href="#home">
+        <a class="brand me-auto" id="brand" href="./">
             <svg viewBox="0 0 512 512" aria-hidden="true">
                 <rect width="512" height="512" rx="100" fill="var(--heading)"/>
                 <g transform="translate(124.54 291.25) scale(.63815)">
@@ -1402,6 +1402,15 @@ Content-Type: application/json
                 localStorage.setItem('theme', root.dataset.theme)
             } catch (e) {
             }
+        };
+
+// Name in the menu: back to the top with a clean address
+        $('brand').onclick = e => {
+            if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+            e.preventDefault();
+            scrollTo(0, 0);
+            const path = location.protocol === 'file:' ? location.pathname : location.pathname.replace(/index\.html$/, '');
+            history.replaceState(null, '', path + location.search)
         };
 
 // Trees along the shore
